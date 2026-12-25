@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B2213"/>
+      <stop offset="50%" stop-color="#4A2E1B"/>
+      <stop offset="100%" stop-color="#1F120A"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A7754D"/>
+      <stop offset="50%" stop-color="#D4B08C"/>
+      <stop offset="100%" stop-color="#7C5234"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E5D3C3"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- Background Card -->
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="14" filter="url(#shadow)"/>
+
+  <!-- Subtle Inner Glow Ring -->
+  <rect x="42" y="42" width="428" height="428" rx="94" fill="none" stroke="#A7754D" stroke-opacity="0.3" stroke-width="4"/>
+
+  <!-- Stylized Monogram "T" -->
+  <g fill="url(#textGrad)">
+    <!-- Top Serif Bar -->
+    <path d="M 120 145 H 392 C 404 145 412 153 412 165 V 185 C 412 195 404 203 392 203 H 304 V 375 C 304 387 296 395 284 395 H 228 C 216 395 208 387 208 375 V 203 H 120 C 108 203 100 195 100 185 V 165 C 100 153 108 145 120 145 Z"/>
+    
+    <!-- Accent Dot -->
+    <circle cx="390" cy="370" r="22" fill="#A7754D"/>
+  </g>
+</svg>
